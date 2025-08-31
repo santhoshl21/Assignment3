@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      line-height: 1.6;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    main {
+      display: flex;
+      margin: 20px;
+    }
+    .posts {
+      flex: 3;
+    }
+    article {
+      background: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    article:hover {
+      transform: translateY(-5px);
+    }
+    article img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    article h2 {
+      margin-top: 0;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #555;
+    }
+    aside {
+      flex: 1;
+      background: #eee;
+      padding: 20px;
+      border-radius: 12px;
+      height: fit-content;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: #fff;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Blog</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <div class="posts">
+      <article>
+        <img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1624733997719/epSIDfbJv.jpeg" alt="Blog Post Image">
+        <h2>First Blog Post</h2>
+        <small>Posted on August 28, 2025</small>
+        <p>Welcome to my blog! This is my first post. Here I’ll share my thoughts and projects...</p>
+        <a href="#" class="btn">Read More</a>
+      </article>
+
+      <article>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShQ1uRJ7SInExQude7Mym78ROh9qqtwVYZ3w&s" alt="Blog Post Image">
+        <h2>Second Blog Post</h2>
+        <small>Posted on August 27, 2025</small>
+        <p>This is my second post. I’m learning how to design a blog using HTML and CSS...</p>
+        <a href="#" class="btn">Read More</a>
+      </article>
+    </div>
+    <aside>
+      <h3>Categories</h3>
+      <ul>
+        <li>Technology</li>
+        <li>Programming</li>
+        <li>Travel</li>
+      </ul>
+      <h3>Recent Posts</h3>
+      <ul>
+        <li>First Blog Post</li>
+        <li>Second Blog Post</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Blog. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
